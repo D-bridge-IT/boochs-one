@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Technische Zusage: keine Verbindung nach außen, keine fremden Skripte, kein Formularversand -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Boochs One – Steuer &amp; Recht</title>
+<link rel="stylesheet" href="app.css?v=4">
+<link rel="icon" href="icon.svg">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark" aria-hidden="true">§</span>
+    <span><b>Boochs One</b><small>Dr. Boochs · Steuer &amp; Recht</small></span>
+  </div>
+  <label class="lang"><span class="sr" id="langLabel">Sprache</span><select id="lang" aria-labelledby="langLabel"></select></label>
+</header>
+<div class="strip"><span id="draft"></span><span class="lock" id="local"></span></div>
+<nav class="tabs" id="tabs" aria-label="Boochs One"></nav>
+<main id="view"></main>
+<footer class="foot"><button type="button" class="link" id="kanzleiLink"></button><p class="note" id="langNote"></p></footer>
+<script src="tax.js?v=2"></script>
+<script src="tips.js?v=2"></script>
+<script src="i18n.js?v=2"></script>
+<script src="lang/de.js?v=4"></script>
+<script src="app.js?v=3"></script>
+</body>
+</html>
