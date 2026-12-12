@@ -37,8 +37,7 @@
   const tip = id => (I.TIPS[S.lang] || {})[id] || I.TIPS.de[id];
 
   function load() {
-    const nav = (navigator.language || 'de').slice(0, 2);
-    const base = fresh(LANGS[nav] ? nav : 'de');
+    const base = fresh('de'); // Deutsch immer als Startsprache; andere Sprachen wählt der Nutzer selbst
     try {
       const saved = JSON.parse(localStorage.getItem(KEY) || 'null');
       if (saved && LANGS[saved.lang] && STEPS[saved.who]) {
